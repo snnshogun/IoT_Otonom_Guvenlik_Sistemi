@@ -1,0 +1,4 @@
+3_ReactNative_Mobil_Arayuz/android/** linguist-vendored
+3_ReactNative_Mobil_Arayuz/ios/** linguist-vendored
+*.html linguist-detectable=false
+*.xml linguist-detectable=false
